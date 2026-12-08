@@ -1,0 +1,2 @@
+compute_disorder
+stack index
