@@ -1,6 +1,6 @@
 #include "push_swap.h"
 
-t_node	*new_node(int value)
+ t_node	*new_node(int value)
 {
 	t_node	*node;
 
@@ -8,6 +8,7 @@ t_node	*new_node(int value)
 	if (!node)
 		return (NULL);
 	node->value = value;
+	node->index = 0;
 	node->next = NULL;
 	return (node);
 }
@@ -72,6 +73,7 @@ void	init_data(t_data *data)
 {
 	data->stack_a = NULL;
 	data->stack_b = NULL;
+	data->mode = MODE_ADAPTIVE;
 	data->bench = 0;
 	data->ops.sa = 0;
 	data->ops.sb = 0;
