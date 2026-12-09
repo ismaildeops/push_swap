@@ -29,8 +29,8 @@ typedef struct s_ops_count
 
 typedef struct s_data
 {
-	t_node		*a;
-	t_node		*b;
+	t_node		*stack_a;
+	t_node		*stack_b;
 	t_ops_count	ops;
 	int			bench;
 }	t_data;
@@ -65,5 +65,10 @@ void	rrr(t_data *data);
 /* Libft */
 int		ft_atoi(char *str);
 char	**ft_split(char const *s, char c);
+
+
+
+void stack_index(t_node *stack);
+double disorder(t_node *stack_a);
 
 #endif

@@ -12,17 +12,19 @@ SRCS		= main.c \
 			  sort_small.c \
 			  sort_radix.c \
 			  ft_atoi.c \
-			  ft_split.c 
+			  ft_split.c \
+			  stack_index.c \
+			  disorder.c
 
 OBJS		= $(SRCS:.c=.o)
 
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	$(CC) $(CFLAGS) $(OBJS) -o $(NAME)
+	$(CC)  $(OBJS) -o $(NAME)
 
 %.o: %.c push_swap.h
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(CC)  -c $< -o $@
 
 clean:
 	rm -f $(OBJS)

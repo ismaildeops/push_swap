@@ -33,22 +33,22 @@ static void	rotate_down(t_node **stack)
 
 void	rra(t_data *data)
 {
-	rotate_down(&data->a);
+	rotate_down(&data->stack_a);
 	data->ops.rra++;
 	write(1, "rra\n", 4);
 }
 
 void	rrb(t_data *data)
 {
-	rotate_down(&data->b);
+	rotate_down(&data->stack_b);
 	data->ops.rrb++;
 	write(1, "rrb\n", 4);
 }
 
 void	rrr(t_data *data)
 {
-	rotate_down(&data->a);
-	rotate_down(&data->b);
+	rotate_down(&data->stack_a);
+	rotate_down(&data->stack_b);
 	data->ops.rrr++;
 	write(1, "rrr\n", 4);
 }

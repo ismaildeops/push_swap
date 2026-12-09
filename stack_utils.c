@@ -70,8 +70,8 @@ void	free_stack(t_node **stack)
 
 void	init_data(t_data *data)
 {
-	data->a = NULL;
-	data->b = NULL;
+	data->stack_a = NULL;
+	data->stack_b = NULL;
 	data->bench = 0;
 	data->ops.sa = 0;
 	data->ops.sb = 0;

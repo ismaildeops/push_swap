@@ -26,14 +26,14 @@ static void	push_top(t_node **src, t_node **dst)
 
 void	pa(t_data *data)
 {
-	push_top(&data->b, &data->a);
+	push_top(&data->stack_b, &data->stack_a);
 	data->ops.pa++;
 	write(1, "pa\n", 3);
 }
 
 void	pb(t_data *data)
 {
-	push_top(&data->a, &data->b);
+	push_top(&data->stack_a, &data->stack_b);
 	data->ops.pb++;
 	write(1, "pb\n", 3);
 }
